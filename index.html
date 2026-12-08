@@ -65,6 +65,8 @@
   --gold-bg: rgba(192, 138, 30, 0.13);
   --bronze: #9c5a37;
   --bronze-bg: rgba(168, 98, 60, 0.12);
+  --silver: #5d6f86;
+  --silver-bg: rgba(93, 111, 134, 0.13);
   --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
   color-scheme: light;
@@ -85,6 +87,8 @@
     --gold-bg: rgba(226, 181, 78, 0.13);
     --bronze: #dd9a74;
     --bronze-bg: rgba(221, 154, 116, 0.13);
+    --silver: #b8c3d3;
+    --silver-bg: rgba(184, 195, 211, 0.14);
     color-scheme: dark;
   }
 }
@@ -103,6 +107,8 @@
   --gold-bg: rgba(226, 181, 78, 0.13);
   --bronze: #dd9a74;
   --bronze-bg: rgba(221, 154, 116, 0.13);
+  --silver: #b8c3d3;
+  --silver-bg: rgba(184, 195, 211, 0.14);
   color-scheme: dark;
 }
 
@@ -390,15 +396,15 @@ html[data-lang="zh"] .lead {
 }
 
 .latest:hover {
-  border-color: var(--bronze);
+  border-color: var(--silver);
 }
 
 .latest .tag {
   flex: none;
   padding: 2px 8px;
   border-radius: 4px;
-  background: var(--bronze-bg);
-  color: var(--bronze);
+  background: var(--silver-bg);
+  color: var(--silver);
   font-family: var(--mono);
   font-size: 11px;
   font-weight: 700;
@@ -434,6 +440,10 @@ html[data-lang="zh"] .lead {
   height: 13px;
   border-radius: 50%;
   background: var(--gold);
+}
+
+.dots i.silver {
+  background: var(--silver);
 }
 
 .dots i.bronze {
@@ -506,7 +516,7 @@ html[data-lang="zh"] .lead {
   margin-left: 8px;
   padding: 1px 6px;
   border-radius: 4px;
-  background: var(--bronze);
+  background: var(--silver);
   color: var(--bg);
   font-family: var(--mono);
   font-size: 10px;
@@ -535,6 +545,10 @@ html[data-lang="zh"] .lead {
 
 .result.gold {
   color: var(--gold);
+}
+
+.result.silver {
+  color: var(--silver);
 }
 
 .result.bronze {
@@ -932,8 +946,8 @@ footer {
           <p class="body" lang="zh-CN">算法竞赛让我习惯了在时间压力下和队友一起设计、实现、调试。我把同样的要求带进 AI 实验：数据干净、实验可复现、结论有证据支撑。</p>
           <a class="latest" href="#honors">
             <span class="tag"><span lang="en">Latest</span><span lang="zh-CN">最新</span></span>
-            <span lang="en"><b>Bronze Medal</b> at the 12th CCPC Leshan Regional · Nov 2026</span>
-            <span lang="zh-CN">第十二届 CCPC 中国大学生程序设计竞赛（乐山站）<b>铜牌</b> · 2026.11</span>
+            <span lang="en"><b>Silver Medal</b> at the 51st ICPC Asia Shanghai Regional · Dec 2026</span>
+            <span lang="zh-CN">第 51 届 ICPC 国际大学生程序设计竞赛亚洲区域赛（上海站）<b>银牌</b> · 2026.12</span>
             <span class="arrow" aria-hidden="true">↓</span>
           </a>
         </section>
@@ -941,9 +955,9 @@ footer {
         <section class="block" id="honors">
           <h2 class="label"><span lang="en">Honors</span><span lang="zh-CN">竞赛荣誉</span></h2>
           <div class="tally">
-            <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i class="bronze gap"></i><i class="bronze"></i><i class="bronze"></i><i class="bronze"></i></span>
-            <p lang="en">3 gold · 4 bronze in 2026</p>
-            <p lang="zh-CN">2026 年 · 3 金 4 铜</p>
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i class="silver gap"></i><i class="bronze gap"></i><i class="bronze"></i><i class="bronze"></i><i class="bronze"></i></span>
+            <p lang="en">3 gold · 1 silver · 4 bronze in 2026</p>
+            <p lang="zh-CN">2026 年 · 3 金 1 银 4 铜</p>
           </div>
           <p class="note" lang="en">ICPC and CCPC are three-person team contests. The ICPC Asia Regionals are the qualifying stage for the ICPC World Finals.</p>
           <p class="note" lang="zh-CN">ICPC、CCPC 均为三人团队赛；ICPC 亚洲区域赛是 ICPC 全球总决赛的选拔赛。</p>
@@ -952,9 +966,18 @@ footer {
             <h3><span lang="en">ICPC &amp; CCPC Regional</span><span lang="zh-CN">ICPC、CCPC 区域赛</span></h3>
             <ul class="honors">
               <li class="honor">
+                <time class="mono" datetime="2026-12-06">2026.12</time>
+                <div class="h-main">
+                  <p class="h-title"><span lang="en">The 51st ICPC Asia Shanghai Regional Contest</span><span lang="zh-CN">第 51 届 ICPC 国际大学生程序设计竞赛亚洲区域赛（上海站）</span><span class="new">NEW</span></p>
+                  <p class="h-sub" lang="en">Team contest · 361 official teams</p>
+                  <p class="h-sub" lang="zh-CN">三人团队赛 · 正式队 361 支</p>
+                </div>
+                <span class="result silver"><span lang="en">Silver</span><span lang="zh-CN">银牌</span></span>
+              </li>
+              <li class="honor">
                 <time class="mono" datetime="2026-11-08">2026.11</time>
                 <div class="h-main">
-                  <p class="h-title"><span lang="en">The 12th China Collegiate Programming Contest (CCPC), Leshan Site</span><span lang="zh-CN">第十二届 CCPC 中国大学生程序设计竞赛（乐山站）</span><span class="new">NEW</span></p>
+                  <p class="h-title"><span lang="en">The 12th China Collegiate Programming Contest (CCPC), Leshan Site</span><span lang="zh-CN">第十二届 CCPC 中国大学生程序设计竞赛（乐山站）</span></p>
                   <p class="h-sub" lang="en">Team contest · 300 official teams</p>
                   <p class="h-sub" lang="zh-CN">三人团队赛 · 正式队 300 支</p>
                 </div>
@@ -1105,7 +1128,7 @@ footer {
 
         <footer>
           <span><span lang="en">© 2026 Xuanyu Ji</span><span lang="zh-CN">© 2026 季轩宇</span></span>
-          <span><span lang="en">Updated November 2026</span><span lang="zh-CN">2026 年 11 月更新</span></span>
+          <span><span lang="en">Updated December 2026</span><span lang="zh-CN">2026 年 12 月更新</span></span>
         </footer>
       </main>
     </div>
