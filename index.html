@@ -940,8 +940,8 @@ footer {
       <main class="content">
         <section class="block" id="profile">
           <h2 class="label"><span lang="en">About</span><span lang="zh-CN">简介</span></h2>
-          <p class="lead" lang="en">I'm a Computer Science undergraduate at Yangzhou University, working toward large language model training. Right now I build safety evaluations for open-source diffusion models and compete in ICPC and CCPC.</p>
-          <p class="lead" lang="zh-CN">扬州大学计算机科学与技术专业本科生，长期方向是大语言模型训练。目前参与开源扩散模型的安全评测项目，同时参加 ICPC、CCPC 程序设计竞赛。</p>
+          <p class="lead" lang="en">I'm a Computer Science undergraduate at Yangzhou University, working toward large language model training. Right now I lead the technical work on a backdoor-detection platform for text-to-image diffusion models and compete in ICPC and CCPC.</p>
+          <p class="lead" lang="zh-CN">扬州大学计算机科学与技术专业本科生，长期方向是大语言模型训练。目前负责一个文生图扩散模型后门检测平台的技术部分，同时参加 ICPC、CCPC 程序设计竞赛。</p>
           <p class="body" lang="en">Competitive programming is where I learned to design, implement, and debug under time pressure as part of a team. I bring the same discipline to AI work: clean data, reproducible experiments, and conclusions backed by evidence.</p>
           <p class="body" lang="zh-CN">算法竞赛让我习惯了在时间压力下和队友一起设计、实现、调试。我把同样的要求带进 AI 实验：数据干净、实验可复现、结论有证据支撑。</p>
           <a class="latest" href="#honors">
@@ -1056,23 +1056,23 @@ footer {
         <section class="block" id="project">
           <h2 class="label"><span lang="en">Project</span><span lang="zh-CN">项目</span></h2>
           <article class="project">
-            <h3><span lang="en">Safety Detection and Evaluation Platform for Open-Source Diffusion Models</span><span lang="zh-CN">开源扩散模型安全检测与评估平台</span></h3>
-            <p class="meta mono" lang="en">Undergraduate Innovation &amp; Entrepreneurship Training Program · Team member · 2026.03 – present</p>
-            <p class="meta mono" lang="zh-CN">大学生创新创业训练计划 · 项目成员 · 2026.03 至今</p>
-            <p class="body" lang="en">A reproducible evaluation workflow for studying safety risks in open-source image generation models: prompt perturbations, adversarial expressions, sensitive semantics, and output consistency.</p>
-            <p class="body" lang="zh-CN">面向开源图像生成模型构建可复现的实验流程，研究提示词扰动、对抗表达、敏感语义和输出一致性等安全风险。</p>
+            <h3><span lang="en">Backdoor Detection Platform for Text-to-Image Diffusion Models</span><span lang="zh-CN">文生图扩散模型后门检测平台</span></h3>
+            <p class="meta mono" lang="en">Provincial Undergraduate Innovation &amp; Entrepreneurship Training Program · Technical lead · 2026.03 – present</p>
+            <p class="meta mono" lang="zh-CN">省级大学生创新创业训练计划 · 技术负责 · 2026.03 至今</p>
+            <p class="body" lang="en">A detection and pre-download check-up platform for text-triggered backdoors in Stable Diffusion 1.5, built with FastAPI, Vue3, and PyTorch.</p>
+            <p class="body" lang="zh-CN">面向 Stable Diffusion 1.5 的文本触发后门，做检测和“下载前体检”平台（FastAPI + Vue3 + PyTorch）。</p>
             <ul class="points">
-              <li><span lang="en">Organizing prompt test sets and a practical risk taxonomy.</span><span lang="zh-CN">整理 Prompt 测试集，设计可落地的风险分类体系。</span></li>
-              <li><span lang="en">Building batch-generation, logging, and result-tracking workflows in Python.</span><span lang="zh-CN">用 Python 搭建批量生成、日志记录和结果追踪流程。</span></li>
-              <li><span lang="en">Linking model configuration, prompts, random seeds, sampling parameters, outputs, and labels for reproducible comparison.</span><span lang="zh-CN">把模型配置、提示词、随机种子、采样参数、输出和标签关联起来，支持可复现的对比。</span></li>
-              <li><span lang="en">Designing human-review fields and report structures for evidence-based analysis.</span><span lang="zh-CN">设计人工复核字段和报告结构，支持基于证据的风险分析。</span></li>
+              <li><span lang="en">Detection: reads only the cross-attention at the end-of-sequence (EOS) token; the threshold comes from a few dozen clean prompts, with no backdoor samples needed.</span><span lang="zh-CN">检测方法：只看句子结束符（EOS）位置的交叉注意力，用几十条正常提示词定阈值，无需后门样本。</span></li>
+              <li><span lang="en">Baselines: reproduced DAA (TPAMI) and T2IShield from their official code under one benchmark; AUROC 0.95–1.00 on six text-encoder backdoor settings, on par with DAA.</span><span lang="zh-CN">基线对比：按官方代码复现 DAA（TPAMI）和 T2IShield，放进同一评测基准；6 类篡改文本编码器的后门上 AUROC 0.95–1.00，与 DAA 基本持平。</span></li>
+              <li><span lang="en">Model check-up: given a HuggingFace repository, downloads only the text encoder, compares it parameter by parameter, inspects the vocabulary, and produces a report.</span><span lang="zh-CN">模型体检：输入 HuggingFace 仓库地址，只下载文本编码器，逐参数比对、检查词表，输出体检报告。</span></li>
+              <li><span lang="en">Rigor: rewrote early baseline reproductions that disagreed with the papers, and fixed a shortcut in the benchmark (token count alone reached AUROC 0.927 in the phrase setting) before comparing methods.</span><span lang="zh-CN">对结论较真：早期基线复现与原文不符，对照官方代码全部重写；先修补评测基准里的捷径（短语场景只凭 token 数 AUROC 就有 0.927），再做方法对比。</span></li>
             </ul>
             <div class="tags">
               <span>Python</span>
-              <span><span lang="en">Prompt evaluation</span><span lang="zh-CN">Prompt 评测</span></span>
-              <span><span lang="en">Risk taxonomy</span><span lang="zh-CN">风险分类</span></span>
-              <span><span lang="en">Batch pipelines</span><span lang="zh-CN">批处理流程</span></span>
-              <span><span lang="en">Reproducibility</span><span lang="zh-CN">实验复现</span></span>
+              <span>PyTorch</span>
+              <span>diffusers</span>
+              <span>FastAPI</span>
+              <span>Vue3</span>
             </div>
           </article>
         </section>
